@@ -14,7 +14,6 @@ Alternatively you can also register a game like this: `client.RegisterGame("game
 If the authentication is completed the `AuthenticationCompleted` event is fired.
 
 **Fetch user data**
-
 <img align="right" src="https://raw.githubusercontent.com/MagnusMogens/Jolt.NET/master/wiki/images/user_cd.png" alt="user class diagram" />
 ```C#
 // You can fetch user data by their id..
